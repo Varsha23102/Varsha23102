@@ -28,9 +28,8 @@
 ### 👨‍💻 Languages
 - C++
 - Python
-- Java
+- C
 - SQL
-- JavaScript
 
 ### 🌐 Web Development
 - HTML
@@ -114,11 +113,7 @@ Consistently solving DSA problems in C++.
 
 📧 Email: **varsha23102@iiitnr.edu.in**
 
-💼 LinkedIn: *(Add your LinkedIn profile link)*
-
-💻 LeetCode: *(Add your LeetCode profile link)*
-
-🌐 Portfolio: *(Coming Soon)*
+💻 LeetCode: *https://leetcode.com/u/Varsha_Dhruw*
 
 ---
 
