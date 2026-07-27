@@ -67,17 +67,6 @@
 - 📖 Improving DSA Skills
 
 ---
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Varsha23102&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Varsha23102&theme=tokyonight&hide_border=true&border_radius=10" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varsha23102&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
-</p>
-
 
 # 🚀 Featured Projects
 
