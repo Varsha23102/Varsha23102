@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Varsha Dhruw
 
-<!--
-**Varsha23102/Varsha23102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech in Data Science & Artificial Intelligence
 
-Here are some ideas to get you started:
+💻 Passionate about AI, Machine Learning, Data Science and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Currently Learning
+
+- Data Structures & Algorithms
+- Machine Learning
+- Deep Learning
+- System Design
+
+---
+
+## 💻 Languages & Tools
+
+Coming Soon...
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn
+- LeetCode
+- GitHub
